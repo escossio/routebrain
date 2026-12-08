@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validação offline do RouteBrain"
+  short_description: "Prepare e valide o RouteBrain em laboratório"
+  default_prompt: "Use $routebrain-offline-validation para validar a versão pública do RouteBrain em um ambiente descartável e explicar os resultados e limites."

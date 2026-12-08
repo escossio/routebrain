@@ -1,0 +1,64 @@
+{
+  "experiment": "routebrain-offline-validation controlled pilot",
+  "date": "2026-12-08",
+  "timezone": "America/Fortaleza",
+  "source_sha": "eb160cb82cc94530802b82a7c32e7149da07a34c",
+  "python": "3.13.5",
+  "dependencies_sha256": "e835f3cbaeedb6dced0d88f584f14d28eb25a6c1fb352d21fb9b8949e891e9a3",
+  "skill_sha256": "41a30e528c84c1c9e1908f8515ac4cbc4cecf48f46f2b7c61ded862c86f2bfcb",
+  "sample_size": {
+    "without_skill": 1,
+    "with_skill": 1
+  },
+  "availability": "Manual metadata catalog in condition B; does not test native discovery",
+  "preparation": "Same public checkout and dependencies prepared before both sessions; dependency installation excluded from comparison",
+  "conditions": [
+    {
+      "name": "A_without_skill",
+      "started_at": "2026-12-08T23:50:31.893826+00:00",
+      "command": [
+        "python",
+        "scripts/offline_check.py"
+      ],
+      "exit_code": 0,
+      "tracked_files_unchanged": true,
+      "syntax": "PASS",
+      "api_import": "PASS",
+      "tests": {
+        "passed": 79,
+        "failed": 0,
+        "skipped": 0
+      },
+      "stdout": "SYNTAX_CHECK=PASS\nAPI_IMPORT=PASS\n........................................................................ [ 91%]\n.......                                                                  [100%]\n79 passed in 0.41s\n",
+      "stdout_sha256": "d1ba21055ddd6f587dcdc8c675f87cac41260077ff853c3b04da6aa776f3da19"
+    },
+    {
+      "name": "B_with_skill",
+      "started_at": "2026-12-08T23:51:07.810704+00:00",
+      "command": [
+        "python",
+        "scripts/offline_check.py"
+      ],
+      "exit_code": 0,
+      "tracked_files_unchanged": true,
+      "syntax": "PASS",
+      "api_import": "PASS",
+      "tests": {
+        "passed": 79,
+        "failed": 0,
+        "skipped": 0
+      },
+      "stdout": "SYNTAX_CHECK=PASS\nAPI_IMPORT=PASS\n........................................................................ [ 91%]\n.......                                                                  [100%]\n79 passed in 0.34s\n",
+      "stdout_sha256": "395cc055ff0b8c094ad83cd1ce9517f6abf7b15e7d738f7c4ccfcfd1dd204cf4",
+      "skill_reading_evidence": "Declared in the session report and listed among consulted sources; no independent full tool transcript audit"
+    }
+  ],
+  "conclusion": "Both conditions completed the task correctly. Usability in this controlled workflow is supported; incremental advantage is not demonstrated.",
+  "not_demonstrated": [
+    "Native client or public-domain discovery",
+    "Cross-client portability",
+    "Generalized reliability or performance gains",
+    "Production readiness or live integrations",
+    "Search ranking, indexing or citation gains"
+  ]
+}
